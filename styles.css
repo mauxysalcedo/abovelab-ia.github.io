@@ -312,3 +312,4 @@ h2 em,h1 em{font-style:normal;color:var(--fucsia)}
   .site-footer .wrap{grid-template-columns:2fr 1fr 1fr}
   .legal{grid-column:1/-1}
 }
+.prueba{margin:-8px 0 24px;font-size:1.05rem}
